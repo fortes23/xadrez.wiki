@@ -1,6 +1,7 @@
 # python - chess
 
-* [python-chess](https://github.com/niklasf/python-chess)
+* [python-chess github](https://github.com/niklasf/python-chess)
+* [python-chess docs](https://python-chess.readthedocs.io/en/latest/)
 
 # Stockfish
 
