@@ -2,6 +2,10 @@
 
 * [scikit-learn](https://scikit-learn.org/stable/)
 
+# python genetic programming
+
+* [DEAP](https://github.com/DEAP/deap)
+
 # python - chess
 
 * [python-chess github](https://github.com/niklasf/python-chess)
