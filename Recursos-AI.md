@@ -7,3 +7,4 @@
 # AI xadrez
 
 * [simple chess bot](https://medium.com/@andreasstckl/writing-a-chess-program-in-one-day-30daff4610ec)
+* [A step-by-step guide to building a simple chess AI](https://www.freecodecamp.org/news/simple-chess-ai-step-by-step-1d55a9266977/)
