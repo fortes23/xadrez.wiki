@@ -4,4 +4,6 @@
 
 * [Sunfish](https://github.com/thomasahle/sunfish)
 
-* [fastchess](https://github.com/thomasahle/fastchess)
+* [Fastchess](https://github.com/thomasahle/fastchess)
+
+* [Giraffe](https://github.com/ianfab/Giraffe)
